@@ -27,5 +27,6 @@ With Halden I wrote, voiced, scored, and edited a 21-minute Pixar-style family C
 - [grlofmstry.com](https://grlofmstry.com)
 - [halfanswer.com](https://halfanswer.com)
 - [Public Grok Bot template](https://grok.com/bot/UoaHfPBoUzCw9D-ooXLM)
+- [Movie Studio, a Grok Bot template for making films](https://x.ai/bot/n-F8CK_cNdKKeNukLQD-Z)
 
 If I'm accepted to Grok for Builders, I'll use Ultra to keep building HypoHairCare, to keep improving the sites and assistants that already help me every day, and to keep making music and stories with Grok.
